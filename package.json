@@ -1,0 +1,11 @@
+{
+  "name": "medscholar-showcase",
+  "private": true,
+  "version": "1.0.0",
+  "description": "MedScholar static product website",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node check-site.mjs"
+  }
+}

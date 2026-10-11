@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#081527" />
+    <meta name="description" content="MedScholar 是面向医学生的桌面智能学习伙伴：课程资料优先、教材出处可核对、支持图片题目与连续追问。" />
+    <link rel="icon" href="img/medscholar-logo.png" type="image/png" />
+    <link rel="stylesheet" href="css/site.css" />
+    <script defer src="js/site.js"></script>
+    <title>MedScholar · 让医学学习有据可循</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳转到正文</a>
+    <header class="site-header" id="top">
+      <div class="shell header-inner">
+        <a class="brand" href="#top" aria-label="MedScholar 返回首页">
+          <img src="img/medscholar-logo.png" alt="" width="42" height="42" />
+          <span>MedScholar<small>医学生智能学习伙伴</small></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="打开导航菜单">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="主导航">
+          <a href="#why">设计初衷</a>
+          <a href="#features">核心能力</a>
+          <a href="#architecture">技术架构</a>
+          <a href="#demo">实例展示</a>
+          <a href="#start">开始使用</a>
+        </nav>
+        <a class="header-cta" href="#download">获取 Windows 版 <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <h1 id="hero-title">MedScholar</h1>
+            <p class="hero-lead">专为医学生而生的 AI 智能体</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#demo">看看真实使用 <span aria-hidden="true">↗</span></a>
+              <a class="button button-ghost" href="#architecture">了解技术架构 <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+          <div class="hero-showcase">
+            <img src="img/screenshots/app-home-clean.png" alt="MedScholar 实际运行的学习工作台界面" />
+          </div>
+        </div>
+        <div class="shell hero-proof" aria-label="产品特点">
+          <span>多学科课程路由</span><i></i><span>教材与课件逐页定位</span><i></i><span>医学主张核验</span><i></i><span>连续学习反馈</span>
+        </div>
+      </section>
+
+      <section class="section why-section" id="why" aria-labelledby="why-title">
+        <div class="shell why-grid">
+          <div>
+            <p class="section-kicker">WHY WE BUILT IT</p>
+            <h2 id="why-title">医学学习需要的，<br />不只是一个“标准答案”。</h2>
+          </div>
+          <div class="why-copy">
+            <p>有时题目一看就会，有时看过解析仍然不懂。更难的是：答案从哪里来？课件和教材是否真的支持这个结论？</p>
+            <p>我们把“查依据、讲机制、再追问”放进同一个学习空间。遇到缺失条件或相互矛盾的选项，MedScholar 会说明原因，而不是强行选一个看似确定的答案。</p>
+            <a class="text-link" href="#features">看看我们如何实现 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section features-section" id="features" aria-labelledby="features-title">
+        <div class="shell">
+          <div class="section-heading">
+            <div><p class="section-kicker">BUILT FOR LEARNING</p><h2 id="features-title">从一道题，走向真正理解。</h2></div>
+            <p>把可靠性放在后台，把清晰、亲切的学习体验留在前台。</p>
+          </div>
+          <div class="feature-stories">
+            <article class="feature-story">
+              <div class="feature-story-copy"><span class="story-number">01 / 课程证据</span><h3>先回到课程，再形成答案</h3><p>按学科检索 PDF 教材与 PPTX 课件，逐页定位相关内容。跨页反应过程会补齐相邻页面，选择题既看题干，也逐项补查选项。</p><div class="feature-detail"><span>课程检索</span><span>跨页证据</span><span>出处可核对</span></div></div>
+              <div class="feature-story-art feature-story-art-one"><img class="feature-story-shot" src="img/screenshots/course-answer-clean.png" alt="课程回答实际运行截图，展示教材引用与思考提示" loading="lazy" /></div>
+            </article>
+            <article class="feature-story feature-story-reverse">
+              <div class="feature-story-copy"><span class="story-number">02 / 图片理解</span><h3>图片题目，也能进入同一条学习链</h3><p>识别题干、选项与图像内容；需要发送图片给视觉模型时先征得本轮批准，关键图像证据保留复核入口。</p></div>
+              <div class="feature-story-art feature-story-art-two"><img class="feature-story-shot" src="img/screenshots/image-question-clean.png" alt="图片题目解析实际运行截图，展示识图、课程检索与证据核验" loading="lazy" /></div>
+            </article>
+            <article class="feature-story">
+              <div class="feature-story-copy"><span class="story-number">03 / 连续学习</span><h3>从课程回答，继续深入</h3><p>回答之后还能沿着同一知识点举例、练习或寻找视频资源；学习不止于看完一次解释。</p></div>
+              <div class="feature-story-art feature-story-art-three"><img class="feature-story-shot" src="img/screenshots/video-learning-clean.png" alt="视频拓展实际运行截图，展示从课程回答延伸到视频学习资源" loading="lazy" /></div>
+            </article>
+            <article class="feature-extension"><span class="story-number">04 / 学习拓展</span><h3>把拓展材料放对位置</h3><p>视频先由问题提炼关键词，再筛选具体候选；论文与课程回答分开呈现，不把未经核验的拓展材料当作教材依据。</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process-section" aria-labelledby="process-title">
+        <div class="shell">
+          <div class="section-heading compact"><div><p class="section-kicker">LEARNING LOOP</p><h2 id="process-title">一次提问，四个连续动作。</h2></div></div>
+          <ol class="process-grid">
+            <li><span>01</span><h3>提出问题</h3><p>文字输入或上传题目截图</p></li>
+            <li><span>02</span><h3>检索与核验</h3><p>查找课程出处，检查结论与证据</p></li>
+            <li><span>03</span><h3>讲清原因</h3><p>直接回答，逐项解释关键机制</p></li>
+            <li><span>04</span><h3>继续学习</h3><p>换讲法、举例、练习与拓展</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section architecture-section" id="architecture" aria-labelledby="architecture-title">
+        <div class="shell">
+          <div class="section-heading light">
+            <div><p class="section-kicker">UNDER THE HOOD</p><h2 id="architecture-title">不是一条提示词，<br />而是一套可检查的架构。</h2></div>
+            <p>从架构设计、受控边界到模型与工具接入，再到证据核验和桌面端交付。</p>
+          </div>
+          <div class="architecture-image-wrap">
+            <img src="img/architecture-build.png" alt="MedScholar 智能体构建六环节：需求与架构、权限与隔离、模型 API 接入、工具模块编写、证据与评测、桌面端交付" loading="lazy" />
+          </div>
+          <div class="architecture-points">
+            <article><img src="img/feature-1.png" alt="" width="48" height="48" /><strong>规划与执行分层</strong><span>Plan-and-Execute 总控，ReAct 式执行具体步骤。</span></article>
+            <article><img src="img/feature-2.png" alt="" width="48" height="48" /><strong>模型按角色路由</strong><span>推理、规划、核验与视觉任务由适配层连接。</span></article>
+            <article><img src="img/feature-3.png" alt="" width="48" height="48" /><strong>证据门槛明确</strong><span>教材位置、原文与医学主张逐项检查；不足时说明限制。</span></article>
+          </div>
+          <a class="button button-primary architecture-cta" href="#download">开始使用 MedScholar <span aria-hidden="true">↗</span></a>
+          <p class="architecture-note">安全说明：当前提供应用级审批、配置隔离与证据发布门槛，不宣称具备操作系统级沙盒。</p>
+        </div>
+      </section>
+
+      <section class="section demo-section" id="demo" aria-labelledby="demo-title">
+        <div class="shell">
+          <div class="section-heading">
+            <div><p class="section-kicker">SEE IT IN ACTION</p><h2 id="demo-title">把实例放在页面上，<br />让能力看得见。</h2></div>
+            <p>以下包含真实程序截图和单独标明的教学示例；图片来自开发过程，不代表每次运行都会获得相同结果。</p>
+          </div>
+          <div class="case-grid">
+            <article class="case-card case-main">
+              <p class="case-label">教学示例 · 生物化学</p>
+              <h3>参与脂肪酸 β-氧化的辅酶有哪些？</h3>
+              <p class="case-question">A. FAD &nbsp; B. NAD⁺ &nbsp; C. NADP⁺ &nbsp; D. CoA-SH</p>
+              <div class="answer-chip">应选 A、B、D</div>
+              <p>第一次脱氢涉及 FAD，第二次脱氢涉及 NAD⁺，硫解需要 CoA-SH。检索应覆盖连续反应步骤，而不是只匹配选项词语。</p>
+              <span class="case-foot">展示的是知识点与产品设计思路，非实时运行成绩。</span>
+            </article>
+            <article class="case-card case-small">
+              <p class="case-label">遇到疑问</p>
+              <h3>“我还是不懂。”</h3>
+              <p>系统沿用当前知识点，换一种更直观的讲法；不需要用户重新输入整道题。</p>
+              <span class="mini-flow">当前主题 <b>→</b> 直观解释 <b>→</b> 举例练习</span>
+            </article>
+          </div>
+
+          <div class="gallery-head"><h3>程序画面</h3><p>点击标签切换截图。截图来自开发版本，实际界面可能随版本更新。</p></div>
+          <div class="gallery" data-gallery>
+            <div class="gallery-tabs" role="tablist" aria-label="程序截图分类">
+              <button type="button" role="tab" id="tab-home" aria-controls="panel-home" aria-selected="true" tabindex="0" data-tab="home">学习工作台</button>
+              <button type="button" role="tab" id="tab-answer" aria-controls="panel-answer" aria-selected="false" tabindex="-1" data-tab="answer">课程回答与引用</button>
+              <button type="button" role="tab" id="tab-image" aria-controls="panel-image" aria-selected="false" tabindex="-1" data-tab="image">图片题目解析</button>
+              <button type="button" role="tab" id="tab-video" aria-controls="panel-video" aria-selected="false" tabindex="-1" data-tab="video">视频学习拓展</button>
+            </div>
+            <div class="gallery-layout">
+              <div class="gallery-viewport">
+                <div id="panel-home" role="tabpanel" aria-labelledby="tab-home" class="gallery-panel is-active" data-panel="home"><img src="img/screenshots/app-home-clean.png" alt="主界面：学科、模式、对话列表与提问区域" loading="lazy" /></div>
+                <div id="panel-answer" role="tabpanel" aria-labelledby="tab-answer" class="gallery-panel gallery-panel-tall" data-panel="answer" hidden><img src="img/screenshots/course-answer-clean.png" alt="课程回答界面：展示教材页码、课程证据与思考提示" loading="lazy" /></div>
+                <div id="panel-image" role="tabpanel" aria-labelledby="tab-image" class="gallery-panel" data-panel="image" hidden><img src="img/screenshots/image-question-clean.png" alt="图片题目解析：识别图片后结合课程资料回答" loading="lazy" /></div>
+                <div id="panel-video" role="tabpanel" aria-labelledby="tab-video" class="gallery-panel" data-panel="video" hidden><img src="img/screenshots/video-learning-clean.png" alt="从课程回答继续拓展到视频学习资源" loading="lazy" /></div>
+              </div>
+              <div class="gallery-aside">
+                <span class="gallery-index">01 / 04</span>
+                <h4 data-gallery-title>从自己的问题开始</h4>
+                <p data-gallery-copy>学科和回答模式可以自动选择，也可以由学生手动指定；每个会话保留自己的学习主题。</p>
+                <button class="gallery-next" type="button">查看下一张 <span aria-hidden="true">↗</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section start-section" id="start" aria-labelledby="start-title">
+        <div class="shell start-grid">
+          <div><p class="section-kicker">GET STARTED</p><h2 id="start-title">从安装到第一次提问，<br />只需几步。</h2><p class="start-lead">桌面端适用于 Windows 10/11 64 位。安装程序包含运行环境；模型调用需要用户自行配置可用的 API Key 与网络连接。</p></div>
+          <ol class="start-steps">
+            <li><span>1</span><div><h3>获取并安装</h3><p>下载 Windows 安装包；若收到压缩包，先解压再运行安装程序。</p></div></li>
+            <li><span>2</span><div><h3>完成配置向导</h3><p>设置模型与 API Key，选择课程资料、引用方式及界面主题。录屏或分享截图时不要暴露密钥。</p></div></li>
+            <li><span>3</span><div><h3>提出问题，继续追问</h3><p>输入文字或上传题目图片。阅读来源后，可继续要求举例、练习、视频或论文拓展。</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="shell faq-grid"><div><p class="section-kicker">使用说明</p><h2 id="faq-title">开始之前，<br />先确认三件事。</h2><p class="faq-intro">关于运行环境、课程证据与医学使用边界。</p></div>
+          <div class="faq-list">
+            <details><summary>必须安装 Python 吗？</summary><p>不需要。Windows 安装包已经包含运行所需环境，但仍需要可用的模型 API Key 和网络连接。</p></details>
+            <details><summary>回答一定来自教材吗？</summary><p>课程资料优先；资料不足时，系统会根据所选证据策略限制或标明外部补充来源。请核对引用与适用范围。</p></details>
+            <details><summary>它可以替代临床判断吗？</summary><p>不能。MedScholar 面向医学学习与科研参考，不替代临床诊断、处方或专业医疗决策。</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section download-section" id="download" aria-labelledby="download-title">
+        <div class="shell download-card">
+          <div><p class="section-kicker">DOWNLOAD</p><h2 id="download-title">准备好开始学习了吗？</h2><p>获取含课程资料的 Windows 版，在自己的电脑上体验 MedScholar。首次使用请按向导自行配置 API Key，切勿分享个人密钥。</p></div>
+          <div class="download-action"><a class="button button-primary" href="https://github.com/kenMoCN/MedScholar/releases/download/MedScholar/MedScholar_Setup_Win64.exe" target="_blank" rel="noopener noreferrer">下载 Windows 安装包 <span aria-hidden="true">↓</span></a><small>Windows 10/11 · 64 位 · 由 GitHub Releases 提供下载</small></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-grid">
+        <div><a class="brand footer-brand" href="#top"><img src="img/medscholar-logo.png" alt="" width="38" height="38" /><span>MedScholar<small>医学生智能学习伙伴</small></span></a><p>让医学学习更有依据，也更有温度。</p></div>
+        <div class="footer-links"><a href="#features">核心能力</a><a href="#architecture">技术架构</a><a href="#demo">实例展示</a><a href="#start">开始使用</a></div>
+        <div class="footer-authors"><span>软件作者</span><strong>山已几</strong><strong>Eternity_fox</strong></div>
+        <div class="footer-project"><span>项目开源</span><a class="footer-github" href="https://github.com/kenMoCN/MedScholar" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 4.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg><span>GitHub <span aria-hidden="true">↗</span></span></a></div>
+      </div>
+      <div class="shell footer-bottom"><span>© 2026 MedScholar</span><span>医学教育与科研参考 · 不用于替代专业医疗判断</span></div>
+    </footer>
+  </body>
+</html>
